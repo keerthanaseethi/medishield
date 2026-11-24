@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Starter Project",
-  description: "A clean starting point for building your site.",
+  title: "MediShield AI — Care-first security",
+  description:
+    "Care-aware healthcare cybersecurity prototype with explainable risk scoring, digital twin simulation, and grounded AI assistance.",
   other: {
     "codex-preview": "development",
   },

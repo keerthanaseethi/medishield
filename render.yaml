@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: medishield
+    runtime: node
+    plan: free
+    branch: main
+    buildCommand: npm run install:ci && npm run build
+    startCommand: npm run start:render
+    healthCheckPath: /api/ask
+    envVars:
+      - key: NODE_VERSION
+        value: 22.13.0
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: MEDISHIELD_MODEL
+        value: gpt-4o-mini
